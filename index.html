@@ -1,0 +1,65 @@
+<form id="inviteForm" action="https://formspree.io/f/mojygyyd" method="POST">
+  <div class="question" id="q1">
+    <div class="q-title">1) If we were cartoon characters, which sidekick would you pick?</div>
+    <label class="option"><input type="radio" name="q1" value="The tea-sipping guru" required>The tea-sipping guru</label>
+    <label class="option"><input type="radio" name="q1" value="The snack-hoarding strategist">The snack-hoarding strategist</label>
+    <label class="option"><input type="radio" name="q1" value="The laugh-at-everything pal">The laugh-at-everything pal</label>
+  </div>
+
+  <div class="question" id="q2">
+    <div class="q-title">2) Choose a superpower you'd rather have for a day:</div>
+    <label class="option"><input type="radio" name="q2" value="Teleportation (no traffic!)" required>Teleportation (no traffic!)</label>
+    <label class="option"><input type="radio" name="q2" value="Perfect coffee brewing instincts">Perfect coffee brewing instincts</label>
+    <label class="option"><input type="radio" name="q2" value="Endless playlist creation">Endless playlist creation</label>
+  </div>
+
+  <div class="question" id="q3">
+    <div class="q-title">3) Pick a snack for our coffee table:</div>
+    <label class="option"><input type="radio" name="q3" value="Chocolate chip cookie" required>Chocolate chip cookie</label>
+    <label class="option"><input type="radio" name="q3" value="Savory samosa">Savory samosa</label>
+    <label class="option"><input type="radio" name="q3" value="Mystery dessert (surprise!)">Mystery dessert (surprise!)</label>
+  </div>
+
+  <div class="question" id="q4">
+    <div class="q-title">4) Which soundtrack fits our hypothetical coffee hangout?</div>
+    <label class="option"><input type="radio" name="q4" value="Chill jazz" required>Chill jazz</label>
+    <label class="option"><input type="radio" name="q4" value="Indie acoustic">Indie acoustic</label>
+    <label class="option"><input type="radio" name="q4" value="Upbeat pop">Upbeat pop</label>
+  </div>
+
+  <div class="quotes">
+    "A cup of coffee shared with a friend is happiness tasted and time well spent." ✨<br>
+    "Do what you love, and you’ll never have to chase a good coffee." 🤍
+  </div>
+
+  <div class="final-ask">
+    <div class="q-title">Final question (very important): Will you have coffee with me?</div>
+    <label class="option" style="display:flex;align-items:center;">
+      <input type="radio" name="coffee" value="Yes" checked> Yes — absolutely (only one option for scientific certainty)
+    </label>
+    <label class="option" style="display:flex;align-items:center;">
+      <input type="radio" name="coffee" value="No" disabled>
+      <span class="disabled-no">No — (not available)</span>
+    </label>
+  </div>
+
+  <div style="margin-top:10px">
+    <label class="small">Add a short note to Snehal (optional):</label>
+    <textarea name="note" id="note" placeholder="Write a friendly message..."></textarea>
+  </div>
+
+  <input type="hidden" name="_subject" value="Snehal — coffee? ☕️">
+  <input type="email" name="_replyto" style="display:none">
+
+  <div class="cta">
+    <button class="primary" type="submit">Submit — Send my invite ✉️</button>
+    <button class="ghost" type="button" id="previewBtn">Preview result</button>
+    <div class="note">This will send the answers automatically to the email configured in Formspree.</div>
+  </div>
+
+  <div class="result" id="resultBox" aria-live="polite"></div>
+</form>
+
+<footer>
+  Crafted with ❤️ — Hosted by you.
+</footer>
